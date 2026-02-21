@@ -1,0 +1,336 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav1{
+            height: 105px;
+            position: sticky;
+            top: 0px;
+            border: 2px solid white;
+            background-color: white;
+        }
+        .nav{
+            height:80px ;
+            display: flex;
+            border: 2px solid rgb(224, 224, 224);
+            background-color: rgb(246, 246, 246);
+            margin: 100px;
+            margin-top: 10px;
+            align-items: center;
+            border-radius: 5px;
+        }
+        div ul li{
+            list-style: none;
+            margin: 10px;
+            font-family:Roboto  ;
+            font-weight: 500;
+            color: rgb(109, 109, 109);
+        }
+        ul{
+            display: flex;
+        }
+        .img1 img{
+            height: 52px;
+            margin: 20px;
+            margin-right: 200px;
+        }
+        .dnld{
+            border: 2px solid #ffda00;
+            background-color: #ffda00;
+            padding: 8px;
+            padding-left: 20px;
+            padding-right: 20px;
+            margin-left: 320px;
+            font-family:Roboto ;
+            color: rgb(23, 23, 23);
+            border-radius: 5px;
+        }
+        .lan{
+            margin-left: 20px;
+            margin-right: 20px;
+            color: black;
+        }
+        .img2 img{
+            height: 20px;
+            margin-top:6px ;
+        }
+        .main1{
+            display: flex;
+            justify-content: center;
+            font-family: Roboto;
+            font-size:50px;
+        }
+        .main1 div{
+            margin-top: 80px;
+        }
+        .main1 img{
+            height: 50px;
+            width: 50px;
+            margin-top: 80px ;
+            margin-left: 10px;
+        }
+        .main2{
+            font-size:large;
+            margin-top: 40px;
+            border: 2px solid white;
+            width: 500px;
+            text-align: center;
+            font-family: Roboto;
+            color: rgb(150, 150, 150);
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+            align-items:center ;
+        }
+        .d2{
+            display: flex;
+            border: 2px solid #ffda00;
+            margin: 40px;
+            padding: 20px;
+            padding-top: 12px;
+            padding-bottom: 12px;
+            background-color: #ffda00;
+            border-radius: 10px;
+        }
+        .d2 a{
+            text-decoration: none;
+            color: black;
+        }
+        .d2 img{
+             margin: 2px;
+             height: 20px;
+        }
+        .d2 div{
+            margin-left: 10px;
+        }
+        .ver{
+            font-family: Roboto;
+            font-size: 25px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: grey;
+        }
+        .ver2{
+            font-size:20px ;
+            margin-top: 4px;
+        }
+        .main0{
+            display: grid;
+            grid-template-columns: 400px 400px 400px;
+            grid-template-rows: 200px 200px 200px 200px;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .main01{
+            border: 2px solid #f2f0ec;
+            background-color:#f2f0ec;
+            font-family:Roboto;
+            text-align: center;
+            font-size: 25px;
+            padding: 15px;
+            border-radius: 13px;
+        }
+        .lang{
+            font-size: 20px;
+            padding: 15px;
+        }
+        .down{
+            font-size: 15px;
+            background-color: #ffda00;
+            border:2px solid #ffda00;
+            padding: 8px;
+            margin: 100px;
+            margin-top: 7px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+        }
+        .code1{
+            font-size: 10px;
+            margin-bottom: 5px;
+        }
+        .code2{
+            font-size: 8px;
+        }
+
+        @media (max-width: 1400px) {
+            .nav{
+                margin: 50px;
+            }
+            .img1 img{
+                margin-right: 100px;
+            }
+            .dnld{
+                margin-left: 150px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+            .nav{
+                margin: 30px;
+            }
+            .img1 img{
+                margin-right: 50px;
+            }
+            .dnld{
+                margin-left: 80px;
+            }
+            .main0{
+                grid-template-columns: 400px 400px;
+                grid-template-rows: repeat(5, 200px);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .nav{
+                margin: 20px;
+                height: auto;
+                flex-wrap: wrap;
+                padding: 10px;
+            }
+            .img1 img{
+                margin-right: 20px;
+            }
+            ul{
+                flex-wrap: wrap;
+                order: 3;
+                width: 100%;
+                justify-content: center;
+            }
+            .dnld{
+                margin-left: auto;
+                order: 1;
+            }
+            .lan{
+                order: 2;
+            }
+            .img2{
+                order: 4;
+            }
+            .main1{
+                font-size: 40px;
+                padding: 0 20px;
+                text-align: center;
+            }
+            .main1 div{
+                margin-top: 60px;
+            }
+            .main2{
+                width: 80%;
+                padding: 0 20px;
+            }
+            .main0{
+                grid-template-columns: 350px 350px;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav{
+                margin: 10px;
+            }
+            .img1 img{
+                height: 40px;
+                margin: 10px;
+            }
+            div ul li{
+                font-size: 14px;
+                margin: 8px;
+            }
+            .dnld{
+                padding: 6px 15px;
+                font-size: 14px;
+            }
+            .lan{
+                font-size: 14px;
+            }
+            .main1{
+                font-size: 32px;
+                flex-direction: column;
+                align-items: center;
+            }
+            .main1 div{
+                margin-top: 40px;
+            }
+            .main1 img{
+                margin-top: 20px;
+                margin-left: 0;
+            }
+            .main2{
+                width: 90%;
+                font-size: 16px;
+            }
+            .main0{
+                grid-template-columns: 1fr;
+                padding: 0 20px;
+            }
+            .main01{
+                width: 100%;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            .down{
+                margin: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav{
+                flex-direction: column;
+                height: auto;
+            }
+            .img1 img{
+                margin-right: 0;
+            }
+            ul{
+                flex-direction: column;
+                align-items: center;
+            }
+            div ul li{
+                margin: 5px;
+            }
+            .dnld{
+                margin-left: 0;
+                margin-top: 10px;
+            }
+            .lan{
+                margin: 10px 0;
+            }
+            .main1{
+                font-size: 24px;
+            }
+            .main1 div{
+                margin-top: 30px;
+            }
+            .main2{
+                font-size: 14px;
+                margin-top: 20px;
+            }
+            .d2{
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 15px;
+            }
+            .d2 img{
+                margin: 5px;
+            }
+            .ver{
+                flex-direction: column;
+                font-size: 20px;
+                text-align: center;
+            }
+            .ver2{
+                font-size: 16px;
+            }
+            .main01{
+                font-size: 20px;
+            }
+            .down{
+                margin: 30px;
+                font-size: 14px;
+            }
+        }
